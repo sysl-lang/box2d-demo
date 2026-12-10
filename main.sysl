@@ -579,7 +579,7 @@ main(args: []string) -> Result[unit, string]
             if !frame.write_png("demo.png").ok()
                 return Err("the screenshot could not be written")
 
-            print("wrote demo.png")
+            println("wrote demo.png")
             running = false
 
     quit()
