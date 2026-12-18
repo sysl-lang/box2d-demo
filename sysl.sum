@@ -1,8 +1,12 @@
 github.com/sysl-lang/box2d v0.1.5 sha256:0a887295678938c96a380f93ac96be19e13b2c9c3a263bd32a41e93533e89416
 github.com/sysl-lang/box2d v0.1.6 sha256:00a716b51b1cfea70a8326637cf5ee8ec5bc44ba7c7699f58e82dd7c796e77e9
 github.com/sysl-lang/box2d v0.1.7 sha256:1f38ff11535f8cb2a50c9c077d04683bbdf4208961eae38eeb11d53ee12c1d6f
+github.com/sysl-lang/box2d v0.1.8 sha256:961e46799717de0b662cec4d80bf95b257f4cc09b8c395f39083edf69580d714
 github.com/sysl-lang/cairo v0.3.4 sha256:7cb2a4f0e3bd98acd834316286f533ed5275fed6f0ec83ec0e79c2c2ca5db7a6
+github.com/sysl-lang/cairo v0.3.5 sha256:df2b88e3c475591f865915f49ac9aa74683bc4707914bed2684c99e89cdbbe5e
 github.com/sysl-lang/png v0.2.4 sha256:5cc0bad5b1aebba8e4a2c6a6a3523d9262843e21d45672a426826406ca1cb63b
+github.com/sysl-lang/png v0.2.6 sha256:cb723d73ff26bf90c6b3006181c4cb020eb5019700230fd5fcdd7e6c9d3d187d
 github.com/sysl-lang/sdl3 v0.3.11 sha256:ddfec9152616d354a488ad9c34fddcc9058b14e1fdbf40f4a5fab1a7214bb170
 github.com/sysl-lang/sdl3 v0.3.25 sha256:a3b370f7b3919c82fbe71e69a9bd848a308c82c45c23cef9bdfe963d775f2405
 github.com/sysl-lang/sdl3 v0.3.27 sha256:009968ed7e555e168342590c9e34e1254f9338f03f736b1135da7a0fd8b8fd99
+github.com/sysl-lang/sdl3 v0.3.30 sha256:1b7d8a7b500581144b289fb8ff6028439d591b3c42f4dfe17a28ba7e00b039bf
